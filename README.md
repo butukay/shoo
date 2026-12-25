@@ -11,7 +11,7 @@
 Linux x86-64, Python 3.11+, a systemd user session and bubblewrap with user namespaces. A GPU is optional. CUDA recipes need a compatible NVIDIA driver.
 
 ```sh
-git clone --depth 1 --branch v0.1.0 https://github.com/butukay/shoo.git && python3 shoo/install.py
+git clone --depth 1 --branch main https://github.com/butukay/shoo.git && python3 shoo/install.py
 ```
 
 Already have the source? Run `python3 install.py` from its root. The installer uses `~/.local/bin/shoo` and leaves your shell configuration alone. If that directory is missing from your PATH, use the full path.
@@ -23,7 +23,7 @@ shoo
 
 ## From a recipe to a reply
 
-With the current source checkout, try a small model on CPU. Shoo shows the files and permissions before asking for approval. The first download is about 492 MiB.
+Start a small model on CPU, ask a question and stop the model. Shoo shows the files and permissions before asking for approval. The first download is about 492 MiB.
 
 ```sh
 shoo run qwen-chat --device cpu --wait
@@ -31,7 +31,15 @@ shoo test "What is the capital of France?"
 shoo stop cpu
 ```
 
-Run `shoo test` for a sample greeting. With an image generator running, try `shoo test image "A red fox in the snow" -o fox.png`. See [quick generation](docs/guide.md#quick-generation) for model selection and stdin. The original v0.1.0 release uses the [HTTP API](docs/api.md#models-and-resources) for chat.
+The reply streams to your terminal. Omit the prompt to try a sample greeting with `shoo test`.
+
+With an image generator running, save a PNG in the current directory.
+
+```sh
+shoo test image "A red fox in the snow" -o fox.png
+```
+
+Use `--model` or `--instance` to [choose a running model](docs/guide.md#quick-generation). If you installed v0.1.0, [update from main](docs/install.md#update-or-roll-back) to get `shoo test`.
 
 The API starts on demand with the default configuration. Other users on the same machine can reach it. [Set a client key](docs/api.md#authentication-and-access) on shared hosts.
 
