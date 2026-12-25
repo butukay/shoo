@@ -1,0 +1,14 @@
+schema = 1
+id = "qwen35-4b"
+kind = "models"
+version = "1"
+label = "Qwen3.5 4B"
+identity = "ggml-org/Qwen3.5-4B-GGUF"
+revision = "8d43d974efc48399cb58957ad49c8b26bf5a109c"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Qwen3.5-4B-Q4_K_M.gguf", "mmproj-Qwen3.5-4B-Q8_0.gguf"]
+projector = "mmproj-Qwen3.5-4B-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

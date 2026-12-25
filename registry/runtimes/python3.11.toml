@@ -1,0 +1,9 @@
+id = "python3.11"
+version = "3.11.18"
+release = "20261215"
+
+[[fetch]]
+name = "cpython-3.11.18+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.11.18%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz"
+size = 44991897
+sha256 = "ef9f5f57239a37e2b2cb0d8b46224e0d42726a6cf052eb66031674138bc35388"

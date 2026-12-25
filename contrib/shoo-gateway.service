@@ -1,0 +1,13 @@
+[Unit]
+Description=Shoo unified OpenAI-compatible LLM gateway
+After=default.target
+
+[Service]
+Type=notify
+ExecStart=%h/.local/bin/shoo gateway
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

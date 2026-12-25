@@ -1,0 +1,17 @@
+schema = 1
+component = "engines"
+label = "Glimmer Turbo · Source"
+provider = "git"
+repo = "NevermindNilas/glimmer-turbo"
+revision = "3e5dfe8808c09177b22c5d15e392531f2af3c576"
+note = "Build scripts and patch for llama.cpp. No prebuilt CUDA binary."
+
+files = [
+  { name = "LICENSE", size = 1082, sha256 = "d43aba1889d66d381642e9675c05b243c28db060c55b00df01b362fadcad9f7b" },
+  { name = "LICENSE.llama.cpp", size = 1078, sha256 = "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d" },
+  { name = "README.md", size = 8048, sha256 = "d0498154e92ce920e82ee2a76f5118a091ec4726975af8699d04378e9c88ff3e" },
+  { name = "install.sh", size = 3081, sha256 = "4246d16095e9f69f0c9ccacfc6645dc4ebeaaee909805511abc7e3b34323b28b" },
+  { name = "patches/glimmer-turbo.patch", size = 519440, sha256 = "8c469cf8338ea196b03c36d6c8f84667d71b90280475822e84ecc6e5a961db43" },
+  { name = "run.sh", size = 1145, sha256 = "10768ce93e4731f8c45115a85a2dfd2f55ebda4479a513a3afbf4e8814e693bc" },
+  { name = "versions.env", size = 530, sha256 = "4683c137789146c4c21f5e8146ca567ee7e87a34f0715d9d616d3db12f896aa2" },
+]

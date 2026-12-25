@@ -1,0 +1,17 @@
+name = "LFM3 VL 2B"
+weights = "shoo/lfm3-vl-2b"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 5120
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 8192
+settings = { context = 16384 }

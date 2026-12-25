@@ -1,0 +1,14 @@
+schema = 1
+id = "bonsai-27b"
+kind = "models"
+version = "1"
+label = "Bonsai 2.5 27B"
+identity = "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+revision = "28a7093cc25bc151cc2b284c5570f12ce343fdcf"
+
+[[artifacts]]
+id = "ptq1-mtp"
+quant = "PTQ1_0"
+files = ["Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf", "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"]
+projector = "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"
+engines = { prismml = "prism-b12232-f702476" }

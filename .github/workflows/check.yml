@@ -1,0 +1,34 @@
+name: Check Shoo
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Validate registry, recipe catalog and portable flows
+        run: |
+          set -euo pipefail
+          export HOME=$(mktemp -d)
+          export XDG_RUNTIME_DIR="$HOME" XDG_CONFIG_HOME="$HOME/config" XDG_DATA_HOME="$HOME/data"
+          export XDG_STATE_HOME="$HOME/state" XDG_CACHE_HOME="$HOME/cache" PYTHONDONTWRITEBYTECODE=1
+          export DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent PYTHONPATH=.:tests
+          python scripts/check_release.py --staged
+          python bin/shoo --version
+          python bin/shoo package validate
+          python bin/shoo recipe index | diff -u recipes.toml -
+          python bin/shoo run qwen-chat --device cpu --dry-run
+          python -W error::ResourceWarning -m unittest -v test_recipes.Documents test_recipes.Lifecycle \
+            test_recipe_sources test_bundled_gguf test_hub test_github_ref test_refs test_selection test_power \
+            test_doctor test_distribution test_first_run test_transfers test_recipe_catalog.CatalogTests

@@ -1,0 +1,13 @@
+schema = 1
+id = "lfm3-1-7b"
+kind = "models"
+version = "1"
+label = "LFM3 1.7B"
+identity = "LiquidAI/LFM3-1.7B-GGUF"
+revision = "cd0c74c575b5c416f3011b5b4c298077f26ca8c2"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["LFM3-1.7B-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

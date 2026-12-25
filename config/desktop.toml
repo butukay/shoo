@@ -1,0 +1,5 @@
+# Shoo works without a personal configuration. Install a recipe to get started.
+[gateway]
+host = "127.0.0.1"
+port = 8410
+autostart = true

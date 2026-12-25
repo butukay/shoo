@@ -1,0 +1,9 @@
+schema = 1
+id = "scratch-fs"
+kind = "mcp"
+version = "v0.11.1"
+label = "MCP Filesystem · temporary files"
+entry = "mcp-filesystem-server"
+adapter = "stdio"
+args = ["/tmp"]
+requirements = { arch = "x86_64", device = "cpu" }

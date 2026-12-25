@@ -1,0 +1,14 @@
+name = "GPT OSS 20B"
+weights = "shoo/gpt-oss-20b-gguf"
+
+[[profiles]]
+id = "compact"
+device = "cuda"
+min_vram = 12288
+settings = { context = 4096 }
+
+[[profiles]]
+id = "long"
+device = "cuda"
+min_vram = 20480
+settings = { context = 16384 }

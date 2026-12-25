@@ -1,0 +1,3 @@
+name = "HyperQwen Chat"
+weights = "shoo/hyperqwen"
+engine = "shoo/vllm@0.31.0"

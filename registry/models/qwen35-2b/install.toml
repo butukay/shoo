@@ -1,0 +1,11 @@
+[[fetch]]
+name = "Qwen3.5-2B-Q8_0.gguf"
+url = "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q8_0.gguf"
+sha256 = "1b04acba824817554f4ce23639bc8495ff70453b8fcb047900c731521021f2c1"
+size = 2012012800
+
+[[fetch]]
+name = "mmproj-F16.gguf"
+url = "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/mmproj-F16.gguf"
+sha256 = "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+size = 668227264

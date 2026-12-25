@@ -1,0 +1,18 @@
+schema = 1
+component = "models"
+label = "Muse Glimmer 1.5 30B"
+provider = "hf"
+repo = "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+revision = "916bf4e6737f6e99751310a7d4c569f21da516aa"
+note = "Main GGUF, DFlash draft and vision projector."
+
+files = [
+  { name = "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf", size = 15686273440, sha256 = "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91" },
+  { name = "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf", size = 1883980192, sha256 = "f60ab6dee1087d830cea161e8b9aa0190fe4e1dd857a78caa892aa2664f461d2" },
+  { name = "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf", size = 1664293760, sha256 = "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827" },
+]
+
+[recipe]
+model = "muse-glimmer-1.5-30b"
+adapter = "Glimmer"
+quant = ["INT4", "Q4_K", "DFlash2"]

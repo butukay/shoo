@@ -1,0 +1,2 @@
+name = "GPT OSS 20B Uncensored"
+weights = "shoo/gpt-oss-heretic-gguf"

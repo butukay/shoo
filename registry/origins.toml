@@ -1,0 +1,33 @@
+# A link identifies a public distribution. Only explicit verification compares installed bytes.
+[models]
+bonsai-2-5-27b = "bonsai-27b@1"
+muse-glimmer-1-5-30b = "muse-gguf"
+hyperqwen = "qwen-fast"
+hyperqwen-original = "qwen-original"
+hyperqwen-uncensored = "qwen-uncensored"
+gpt-oss-20b = "oss-20b-gguf"
+gpt-oss-20b-uncensored = "oss-heretic-gguf"
+klein-4b = "flux-klein-sdnq"
+krea-2-turbo = "krea-turbo-sdnq"
+moss-orbitquant = "moss-w4a8"
+moss-bf16 = "moss-sft"
+whisper-large-v3 = "whisper-large-ct2"
+
+[engines]
+prismml-local = "prismml@prism-b12232-f702476"
+llama-linux = "llama-cuda@b11429"
+glimmer = "glimmer-source"
+ollama = "ollama-linux"
+vllm = "vllm-wheel"
+imagegen = "diffusers"
+whisper = "faster-whisper"
+
+[variants]
+gpt-oss-20b = "Alternate"
+hyperqwen = "Prepared"
+hyperqwen-original = "Base"
+gpt-oss-20b-uncensored = "Weights"
+glimmer = "Source"
+imagegen = "Library"
+whisper = "Library"
+vllm = "Wheel"

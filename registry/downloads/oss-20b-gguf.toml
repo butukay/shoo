@@ -1,0 +1,16 @@
+schema = 1
+component = "models"
+label = "GPT OSS 20B"
+provider = "hf"
+repo = "ggml-org/gpt-oss-20b-GGUF"
+revision = "41e8a94d15d62070b36cf4553a0250717ecf46b8"
+note = "MXFP4 GGUF for llama.cpp. This build differs from the Ollama distribution."
+
+files = [
+  { name = "gpt-oss-20b-MXFP4.gguf", size = 12109566624, sha256 = "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901" },
+]
+
+[recipe]
+model = "gpt-oss-20b"
+adapter = "llama.cpp"
+quant = ["GGUF", "MXFP4"]

@@ -1,0 +1,26 @@
+schema = 1
+component = "models"
+label = "Krea 2 Turbo"
+provider = "hf"
+repo = "OzzyGT/Krea_2_Turbo_sdnq_dynamic_4bit"
+revision = "3c0f2ca8f55140a36d2eba61464831047e6c36b2"
+note = "SDNQ model, encoders and VAE."
+
+files = [
+  { name = "model_index.json", size = 586, sha256 = "7d6c1206e369286df31244670a9a38fc73b077d8f64b4d273abb20ef9a8a8b93" },
+  { name = "scheduler/scheduler_config.json", size = 486, sha256 = "4d8ea4471195528cdb84fcb8d37cd54ff442b9c02ff74f7d16d0a7a2f14b9467" },
+  { name = "text_encoder/config.json", size = 33356, sha256 = "8b177da19bfb1ff146cbe1b344abae23ffa3c569255df3f33f3fa3c6f010b947" },
+  { name = "text_encoder/model.safetensors", size = 3062036496, sha256 = "afbf7bf5538760a82714c5f15e3d17aee1ed7fd6443a0d6be6419dd7cec68a51" },
+  { name = "tokenizer/chat_template.jinja", size = 5292, sha256 = "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4" },
+  { name = "tokenizer/tokenizer.json", size = 11422650, sha256 = "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506" },
+  { name = "tokenizer/tokenizer_config.json", size = 664, sha256 = "c871ed314285a377eccf509b906aa5fe015d5e79a3ddab2c198467329127ead6" },
+  { name = "transformer/config.json", size = 15227, sha256 = "cb771c3fbe1b581be66e4948a021bb1ba1753ce74788c3c0b0882d8e54cf8d1b" },
+  { name = "transformer/diffusion_pytorch_model.safetensors", size = 7348837562, sha256 = "b42987209cbbc14daebe46b65053a16336a376bc644e194f07fd1955488d6c3e" },
+  { name = "vae/config.json", size = 791, sha256 = "54949c79def0d1060353c3fbfd4d2d2c4815ae241da6d6d28c99634c4eac6e6e" },
+  { name = "vae/diffusion_pytorch_model.safetensors", size = 507591892, sha256 = "ab1b61103959913d6c7e628cf793dbb2ca4726a40a3b3ae206c52b8e75bf6f08" },
+]
+
+[recipe]
+model = "image/krea-2-turbo"
+adapter = "ImageGen"
+quant = ["SDNQ", "4-bit"]

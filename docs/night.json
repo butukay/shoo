@@ -1,0 +1,38 @@
+{
+  "gpu": "cpu",
+  "cases": [
+    {
+      "model": "qwen-05b",
+      "artifact": "q4"
+    },
+    {
+      "model": "qwen-05b",
+      "artifact": "q8"
+    }
+  ],
+  "matrix": {
+    "context": [
+      4096,
+      8192
+    ]
+  },
+  "workloads": [
+    {
+      "prompt": "Compute 12 + 30. Output the number alone.",
+      "expected": "42",
+      "seed": 42,
+      "max_tokens": 64
+    },
+    {
+      "prompt": "Reply with only the lowercase name of the capital of Italy.",
+      "expected": "rome",
+      "seed": 7
+    }
+  ],
+  "repeats": 3,
+  "warmup": 1,
+  "timeout": 300,
+  "budget": 7200,
+  "until": "07:00",
+  "wait": 60
+}

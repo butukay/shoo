@@ -1,0 +1,16 @@
+name = "HyperQwen 3.8 27B Original"
+weights = "shoo/qwen-original"
+
+[[profiles]]
+id = "rtx-3090"
+device = "cuda"
+gpu = "RTX 3090"
+min_vram = 22000
+settings = { context = 4096, parallel = 1, gpu_memory = 0.90 }
+
+[[profiles]]
+id = "rtx-5080"
+device = "cuda"
+gpu = "RTX 5080"
+min_vram = 15000
+settings = { context = 4096, parallel = 1, gpu_memory = 0.84, cpu_offload = 10 }

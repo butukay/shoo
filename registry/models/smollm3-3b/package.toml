@@ -1,0 +1,13 @@
+schema = 1
+id = "smollm3-3b"
+kind = "models"
+version = "1"
+label = "SmolLM3 3B"
+identity = "ggml-org/SmolLM3-3B-GGUF"
+revision = "4965cb60b150737b68a0408c36aeefb65078f894"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["SmolLM3-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

@@ -1,0 +1,13 @@
+schema = 1
+id = "whisper-small"
+kind = "models"
+version = "1"
+label = "Whisper Small"
+identity = "Systran/faster-whisper-small"
+revision = "536b0662742c02347bc0e980a01041f333bce120"
+
+[[artifacts]]
+id = "ct2"
+quant = "FP16"
+files = ["model.bin", "config.json", "tokenizer.json", "vocabulary.txt"]
+engines = { whisper-local = "local" }

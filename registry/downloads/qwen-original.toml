@@ -1,0 +1,31 @@
+schema = 1
+component = "models"
+label = "HyperQwen 3.8 27B Original"
+provider = "hf"
+repo = "dbirks/Qwen3.8-27B-W4A16-AutoRound"
+revision = "1f05c441c4e64ae0549de44fa9ea5a6d43610314"
+note = "Upstream AutoRound weights without local MTP preparation."
+
+files = [
+  { name = "chat_template.jinja", size = 8952, sha256 = "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041" },
+  { name = "config.json", size = 15587, sha256 = "3176e8ef1f8a6a11ca189436a8ad9245973d420a4eb5acca67be3fb0a5d2f98c" },
+  { name = "generation_config.json", size = 219, sha256 = "1a450b75a54bf9e6ffdc681d8b764d453061dd2d271df33fcfed46949b67c3de" },
+  { name = "model-00001-of-00007.safetensors", size = 3211003472, sha256 = "6b2adc4f1b93386eedd033a62c63221bf85e789c09ada8ff43939c55e9f06250" },
+  { name = "model-00002-of-00007.safetensors", size = 3195027104, sha256 = "a223fa487834749a14d86d558af9a4d5799b79be9bc28bdefa43eed055d10578" },
+  { name = "model-00003-of-00007.safetensors", size = 3195027104, sha256 = "8719567ac822768ac61872894604d3a4d13f2edbd22c9bd3c4680ebc83e24ca5" },
+  { name = "model-00004-of-00007.safetensors", size = 3217442568, sha256 = "8faf8d4a57c69b9b96e27c4eabf1ba0caadd3d48344d6f65df17f30da2a7e6e3" },
+  { name = "model-00005-of-00007.safetensors", size = 699275200, sha256 = "0994bb8d91c07ceefc4bfffd3a7b7fd110cc9bd3ce865bdcb2821abf02a02fab" },
+  { name = "model-00006-of-00007.safetensors", size = 2542807272, sha256 = "55a14ee79d3e5a65a8731d89426f4df477e8bdc7daa7976d41254d8afb9432f0" },
+  { name = "model-00007-of-00007.safetensors", size = 2542796896, sha256 = "6866cf8adcccc4cc6a00e74bc025f1a774fb52103b70f2674d0288272951a733" },
+  { name = "model.safetensors.index.json", size = 198290, sha256 = "43b30ffd1e2f940a08e2ea03f6039ad26008949af74158855beeec2b2cd79a86" },
+  { name = "model_extra_tensors.safetensors", size = 849400392, sha256 = "1d8268aa85ace093a561e3e7b63b9d390dac1cd55a90cd55b5ec509c3c9da9fe" },
+  { name = "processor_config.json", size = 1191, sha256 = "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1" },
+  { name = "quantization_config.json", size = 11112, sha256 = "2f3122aa57dd2f35fda8e08f3e1c0ca4e16b72a6eda3f26a435455dfe7fd2d50" },
+  { name = "tokenizer.json", size = 19989325, sha256 = "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523" },
+  { name = "tokenizer_config.json", size = 1166, sha256 = "5f7aa0d810000c4a0940b35c8f16e56c3439260fccc13a321826ebc3ccf2501f" },
+]
+
+[recipe]
+model = "hyperqwen-original"
+adapter = "vLLM"
+quant = ["W4A16", "AutoRound"]

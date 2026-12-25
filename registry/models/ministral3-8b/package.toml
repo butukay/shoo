@@ -1,0 +1,17 @@
+schema = 1
+id = "ministral3-8b"
+kind = "models"
+version = "1"
+label = "Ministral 3 8B Instruct"
+identity = "mistralai/Ministral-3-8B-Instruct-2512-GGUF"
+revision = "0102285ad796bd99af90f58de616092e5630e970"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = [
+  "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+  "Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf",
+]
+projector = "Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

@@ -1,0 +1,2 @@
+name = "Muse Glimmer 1.5 30B"
+weights = "shoo/muse-gguf"

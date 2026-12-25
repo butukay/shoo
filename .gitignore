@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.egg-info/
+dist/
+build/
+
+# Private worktrees and local installations
+/models/
+/runtime/
+/cache/
+/legacy/
+/mcp/
+/.shoo-source-*/
+
+# Old local UI captures outside the published guide
+/docs/screens/engine.png
+/docs/screens/install.png
+/docs/screens/reference.png
+/docs/screens/review.png

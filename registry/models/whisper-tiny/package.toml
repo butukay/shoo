@@ -1,0 +1,30 @@
+schema = 1
+id = "whisper-tiny"
+kind = "models"
+version = "2"
+label = "Whisper Tiny"
+identity = "Systran/faster-whisper-tiny"
+revision = "d90ca5fe260221311c53c58e660288d3deb8d356"
+
+[defaults.cpu]
+artifact = "ct2"
+engine = "whisper-local"
+preset = "default"
+
+[defaults.cuda]
+artifact = "ct2"
+engine = "whisper-local"
+preset = "default"
+
+[[artifacts]]
+id = "ct2"
+quant = "FP16"
+files = ["model.bin", "config.json", "tokenizer.json", "vocabulary.txt"]
+engines = { whisper-local = "local" }
+
+[[profiles]]
+id = "beam5"
+label = "Beam search · width 5"
+match = {}
+options = { beam_size = 5 }
+evidence = "candidate"

@@ -1,0 +1,271 @@
+schema = 1
+
+[[recipes]]
+id = "bonsai"
+path = "registry/recipes/bonsai.toml"
+sha256 = "96b5bff4383ca828c743730466e9463e5c92cefb37b582bfec72d1ddea1c139b"
+
+[[recipes]]
+id = "deepseek-r1-8b"
+path = "registry/recipes/deepseek-r1-8b.toml"
+sha256 = "60db3689dc6cd9137fca69892b50e29d34eca370a68ac7c3e010497711bc7c4b"
+
+[[recipes]]
+id = "flux"
+path = "registry/recipes/flux.toml"
+sha256 = "2d8b6e24adb019b67c8e7c1cd7d255bb7c4619489b2cd3de447ebac46d2c74c3"
+
+[[recipes]]
+id = "gemma4-12b"
+path = "registry/recipes/gemma4-12b.toml"
+sha256 = "259739b1bf8b3e4cdce4546ca330f32e7bb9ee752271c91514048ac9c4902117"
+
+[[recipes]]
+id = "gemma4-26b"
+path = "registry/recipes/gemma4-26b.toml"
+sha256 = "3ad4ecd9415edc8a167a390a3cd0d4d009dd6186c4ce8156fe21581aeee38c27"
+
+[[recipes]]
+id = "gemma4-31b"
+path = "registry/recipes/gemma4-31b.toml"
+sha256 = "f91ca6b6cba31aad6f930a41bf1667578c779aebe539d3a4dc8f53de5c56f937"
+
+[[recipes]]
+id = "gemma4-e2b"
+path = "registry/recipes/gemma4-e2b.toml"
+sha256 = "35cf8c27d3cb626a9e2598549495d351a2d68ab735918668cdf0f803074731d8"
+
+[[recipes]]
+id = "gemma4-e4b"
+path = "registry/recipes/gemma4-e4b.toml"
+sha256 = "b28018b5fa288485bafb7be2a398e4ba0ab41729962ad847d0ab3fdcf6464909"
+
+[[recipes]]
+id = "glm47-flash"
+path = "registry/recipes/glm47-flash.toml"
+sha256 = "d2e9f37f96a9ced450ded81257085d0efa2ad260fc6af282f08521b027aa1726"
+
+[[recipes]]
+id = "gpt-oss-120b"
+path = "registry/recipes/gpt-oss-120b.toml"
+sha256 = "5b6ba5eeb4a3033214b390b8f64c5bec267a0712cd95a9b05b03b555646ede06"
+
+[[recipes]]
+id = "gpt-oss-heretic"
+path = "registry/recipes/gpt-oss-heretic.toml"
+sha256 = "7bc040711bf16812a387ce70098673b1c0d765e331af4343590cb2814f467bee"
+
+[[recipes]]
+id = "gpt-oss"
+path = "registry/recipes/gpt-oss.toml"
+sha256 = "487d2aa07d946823bf2ac92bed6e73a13d3bb4f4516ea6f853cdc4cf5f0f6baf"
+
+[[recipes]]
+id = "hyperqwen-original"
+path = "registry/recipes/hyperqwen-original.toml"
+sha256 = "ed702e5f0126c5d3764ec5d5c166395513021c952f094351ebc63d065b21d1ab"
+
+[[recipes]]
+id = "hyperqwen-uncensored"
+path = "registry/recipes/hyperqwen-uncensored.toml"
+sha256 = "d5959b5aad7ac7be2754db7ce46f22ee23474d469ef23c9e347ea8c515deb85e"
+
+[[recipes]]
+id = "hyperqwen"
+path = "registry/recipes/hyperqwen.toml"
+sha256 = "cf78ed5ee4fe3618a0346f0906961e57d6d8e925398f813ea01d3b238c39b39b"
+
+[[recipes]]
+id = "inkling2-mini"
+path = "registry/recipes/inkling2-mini.toml"
+sha256 = "0f60ec3d80c2098ca18386e0defea8ead38aaade1152c37a7c2451a4e02f7337"
+
+[[recipes]]
+id = "krea"
+path = "registry/recipes/krea.toml"
+sha256 = "ca0f4818321a95e98e991395964e1d24401848e26410c6306291f57ba510011b"
+
+[[recipes]]
+id = "lfm25-24b"
+path = "registry/recipes/lfm25-24b.toml"
+sha256 = "1459eb3b47a06fea6ea243b0caef20bfb3dd88166d6bb966d30de56e7f608977"
+
+[[recipes]]
+id = "lfm3-1-7b"
+path = "registry/recipes/lfm3-1-7b.toml"
+sha256 = "7124ea08be9d60ed8431c96262f1df94f87f3ce4f1b33512de7237bbdf5751ab"
+
+[[recipes]]
+id = "lfm3-vl-2b"
+path = "registry/recipes/lfm3-vl-2b.toml"
+sha256 = "c36cfb5f52ec5c92fad415a699bba1e6a7b852bb628024e40a0c78253f9abd8f"
+
+[[recipes]]
+id = "llama31-8b"
+path = "registry/recipes/llama31-8b.toml"
+sha256 = "cb728614b6054b10444e1ae92e9ecf31a6512599fa6507748083c6c692510c2f"
+
+[[recipes]]
+id = "llama32-3b"
+path = "registry/recipes/llama32-3b.toml"
+sha256 = "ac7cf7dfd27b611f514bc007cef13a8c9bdef5097145a5972c045bd64c3ae69e"
+
+[[recipes]]
+id = "ministral3-14b"
+path = "registry/recipes/ministral3-14b.toml"
+sha256 = "b0ddb51a135e6df960ff1ecfaefdda694d8cab7f571b0cf1eda1bde96d05d70c"
+
+[[recipes]]
+id = "ministral3-3b"
+path = "registry/recipes/ministral3-3b.toml"
+sha256 = "5487ff7dd061511957dd2512a9cc8d61ebe6d6fa705ce0b9461d18a468beebc2"
+
+[[recipes]]
+id = "ministral3-8b"
+path = "registry/recipes/ministral3-8b.toml"
+sha256 = "28214122c085467bd4bd7a8c7e028e4897f7fba6ac3f4f40a0d569e777b8d09c"
+
+[[recipes]]
+id = "moss-bf16"
+path = "registry/recipes/moss-bf16.toml"
+sha256 = "a06e7e379eed90df9827ca8b1395ea8adbf7a7bd2d849f733af7ed9b7f0f296e"
+
+[[recipes]]
+id = "moss"
+path = "registry/recipes/moss.toml"
+sha256 = "93fa937269cc8ae3323d7bcd226e1db40f7cc9167e66792c04eb3292db60ec4e"
+
+[[recipes]]
+id = "muse-strata"
+path = "registry/recipes/muse-strata.toml"
+sha256 = "edfdd72acbeab25a8018f88db3722f1ef9a480a315c8c0773d2fde864ad4241e"
+
+[[recipes]]
+id = "muse"
+path = "registry/recipes/muse.toml"
+sha256 = "c534a4aa1c61888785724967845d4806391ead360052bb654227a9663be0a77a"
+
+[[recipes]]
+id = "nemotron3-nano-4b"
+path = "registry/recipes/nemotron3-nano-4b.toml"
+sha256 = "be738b54fd6b7d4fc81d88d1190c152c5bc0af75227074e17ae25c64d97ce25d"
+
+[[recipes]]
+id = "nemotron35-bolt-e4b"
+path = "registry/recipes/nemotron35-bolt-e4b.toml"
+sha256 = "0e0ece08b686b674e8d40ab2e955d189c5924905b613abfe61e9bef2a964e090"
+
+[[recipes]]
+id = "nemotron35-lightning-30b"
+path = "registry/recipes/nemotron35-lightning-30b.toml"
+sha256 = "32001456ae3d516690633ecc45cdfe5bcf28ac25792f4ba98588c9706cbb3446"
+
+[[recipes]]
+id = "phi4-mini"
+path = "registry/recipes/phi4-mini.toml"
+sha256 = "37e9d778d85cc10a176157e839122b7dd6298e870202462566b8523381cea0b3"
+
+[[recipes]]
+id = "qwen-chat"
+path = "registry/recipes/qwen-chat.toml"
+sha256 = "3f21fea631dcc56b2f52f12878b501b8b8b5a0be6a62191cf21b3003c166ec6e"
+
+[[recipes]]
+id = "qwen-fast"
+path = "registry/recipes/qwen-fast.toml"
+sha256 = "f30d94c9104622ed15f1722839353610bdaff71305fe49efe6545a1c3eeed575"
+
+[[recipes]]
+id = "qwen3-4b"
+path = "registry/recipes/qwen3-4b.toml"
+sha256 = "d9b72da670fe24cb713489b0cbd00516f1f92b8e2ce7c1025d5d3be9c7c38a59"
+
+[[recipes]]
+id = "qwen3-coder-30b"
+path = "registry/recipes/qwen3-coder-30b.toml"
+sha256 = "34575400afa0438fa5c579ce2dcf4a3ad643f0e7cc8e993f7cf4b76a6e6ffc93"
+
+[[recipes]]
+id = "qwen3-vl-8b"
+path = "registry/recipes/qwen3-vl-8b.toml"
+sha256 = "2e011458679fce0785bda89584394da779187f072bcd0b315a8dbc2103ab7be2"
+
+[[recipes]]
+id = "qwen35-0-8b"
+path = "registry/recipes/qwen35-0-8b.toml"
+sha256 = "20f4485d94eafb6ad36b7660cce5ac84397a46e02b4462976497a0786b301f06"
+
+[[recipes]]
+id = "qwen35-2b"
+path = "registry/recipes/qwen35-2b.toml"
+sha256 = "aaf411fa3e23ba238f687905cd87d8d6eef73c93f88c445c57c1a785cafcc909"
+
+[[recipes]]
+id = "qwen35-4b"
+path = "registry/recipes/qwen35-4b.toml"
+sha256 = "7998e03c4892fa103ba3c915f4ea3dd95e63cf45d7ae87605364bafd3c4c8d34"
+
+[[recipes]]
+id = "qwen35-9b"
+path = "registry/recipes/qwen35-9b.toml"
+sha256 = "5595997e05b0798663f79200d7ea08f4b839ee5dba3b8aa6b949d9e75745700e"
+
+[[recipes]]
+id = "qwen36-35b"
+path = "registry/recipes/qwen36-35b.toml"
+sha256 = "6e63ac23576c3f16cb5eaaf6ac0701f5894b13b63b774605c17019be45ef4f72"
+
+[[recipes]]
+id = "qwen38-27b"
+path = "registry/recipes/qwen38-27b.toml"
+sha256 = "2c3c5339cfe6658d02385d96507b7f78d8866230adbeb9dd8362d996402a72c9"
+
+[[recipes]]
+id = "qwen4-35b"
+path = "registry/recipes/qwen4-35b.toml"
+sha256 = "ad2598b7d67f0209b241c576c061bbbce584e10325a6372f5b1a2d8b628bd500"
+
+[[recipes]]
+id = "qwen4-basalt"
+path = "registry/recipes/qwen4-basalt.toml"
+sha256 = "708cdde42aacbc6ba973706921c02ca48cd9391b7ada1fc81254cde5728d5d39"
+
+[[recipes]]
+id = "smollm3-3b"
+path = "registry/recipes/smollm3-3b.toml"
+sha256 = "e4c1569ce9e2010d288f4b769590f14ef2c855fa6e7830aef1835b22f4233a4e"
+
+[[recipes]]
+id = "vision"
+path = "registry/recipes/vision.toml"
+sha256 = "38e8c5b74174fa74e2384fa37612e46cff5c3093a1d93cba3a66e86cc61da368"
+
+[[recipes]]
+id = "whisper-base"
+path = "registry/recipes/whisper-base.toml"
+sha256 = "f3b5cbf9196098e5418ab3b53661587e5645c1c6aff6aaf78df16bc5d7f62390"
+
+[[recipes]]
+id = "whisper-large-v3-turbo"
+path = "registry/recipes/whisper-large-v3-turbo.toml"
+sha256 = "fd126ee0654136467d6fbd77df357956e60aa7b2a29c15dac8338f5e3ed0848b"
+
+[[recipes]]
+id = "whisper-medium"
+path = "registry/recipes/whisper-medium.toml"
+sha256 = "e62e7a970486c7fa095e2d519bdb830dd6fd76b30652f434c35f99896be9cd73"
+
+[[recipes]]
+id = "whisper-small"
+path = "registry/recipes/whisper-small.toml"
+sha256 = "7740dcad4fdcc4338aa45762cadb8c5e343ab980fef820cdafb80cb03e5dd0c2"
+
+[[recipes]]
+id = "whisper-tiny"
+path = "registry/recipes/whisper-tiny.toml"
+sha256 = "2cfb3eacfaa1afdfd23d5e0b7f3a23254877b5d2251dcb5b92b4fcc6785c4638"
+
+[[recipes]]
+id = "whisper"
+path = "registry/recipes/whisper.toml"
+sha256 = "af8837e58b9c5849d96ae17c8f79f7837a5689b481d8428c9d99cc1a8796a96a"

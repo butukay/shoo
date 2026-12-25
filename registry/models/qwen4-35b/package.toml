@@ -1,0 +1,19 @@
+schema = 1
+id = "qwen4-35b"
+kind = "models"
+version = "1"
+label = "Qwen4 35B A3B"
+identity = "ggml-org/Qwen4-35B-A3B-GGUF"
+revision = "3491e7cd686ae33d406931faf76db98fc6cb9c06"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = [
+  "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+  "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+  "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+  "mmproj-Qwen4-35B-A3B-Q8_0.gguf",
+]
+projector = "mmproj-Qwen4-35B-A3B-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

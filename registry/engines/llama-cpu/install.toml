@@ -1,0 +1,5 @@
+[[fetch]]
+name = "llama-b13708-bin-ubuntu-x64.tar.gz"
+url = "https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-bin-ubuntu-x64.tar.gz"
+sha256 = "547db3d043ef0ceaebd7cd1712b47fdb7031659474bbc95c065efc0cba1a26b3"
+size = 24833127

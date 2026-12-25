@@ -1,0 +1,13 @@
+schema = 1
+id = "gpt-oss-heretic-gguf"
+kind = "models"
+version = "1"
+label = "GPT OSS 20B Uncensored"
+identity = "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF"
+revision = "7d1cdd0b512682dae86ea5e6064dad760ca76815"
+
+[[artifacts]]
+id = "mxfp4"
+quant = "MXFP4"
+files = ["p-e-w_gpt-oss-20b-heretic-MXFP4_MOE.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

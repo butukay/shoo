@@ -1,0 +1,7 @@
+schema = 1
+id = "whisper-large-v3"
+kind = "models"
+source = "local"
+binding = "whisper/large-v3"
+engine = "shoo/whisper"
+files = ["model.bin", "config.json", "tokenizer.json"]

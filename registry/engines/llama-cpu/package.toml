@@ -1,0 +1,8 @@
+schema = 1
+id = "llama-cpu"
+kind = "engines"
+version = "b13708"
+label = "llama.cpp · CPU"
+entry = "llama-server"
+adapter = "llama.cpp"
+requirements = { arch = "x86_64", device = "cpu" }

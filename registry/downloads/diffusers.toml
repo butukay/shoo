@@ -1,0 +1,11 @@
+schema = 1
+component = "engines"
+label = "Diffusers · Wheel"
+provider = "pypi"
+repo = "diffusers"
+revision = "0.42.1"
+note = "Python library used by the ImageGen service."
+
+files = [
+  { name = "diffusers-0.42.1-py3-none-any.whl", size = 6355908, sha256 = "9154faa704ce00e0b77f568e0d64786064368528aab5fc14eeea92f87d788014", url = "https://files.pythonhosted.org/packages/e1/e9/4328c781bc64f8b74363f66674c00e65021e9a857fb9cb4882ed447956cd/diffusers-0.42.1-py3-none-any.whl" },
+]

@@ -1,0 +1,14 @@
+schema = 1
+id = "qwen36-35b"
+kind = "models"
+version = "1"
+label = "Qwen3.6 35B A3B"
+identity = "ggml-org/Qwen3.6-35B-A3B-GGUF"
+revision = "52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Qwen3.6-35B-A3B-Q4_K_M.gguf", "mmproj-Qwen3.6-35B-A3B-Q8_0.gguf"]
+projector = "mmproj-Qwen3.6-35B-A3B-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

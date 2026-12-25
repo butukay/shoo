@@ -1,0 +1,5 @@
+[[fetch]]
+name = "NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf"
+url = "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/resolve/8e81be55c5aa3d63bb82b6ceec62d50805d9e1bb/NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf"
+sha256 = "e515c9ceb10ae503db22a201fade92167f757510d1247a65987f8b6ae9e296e7"
+size = 2900295712

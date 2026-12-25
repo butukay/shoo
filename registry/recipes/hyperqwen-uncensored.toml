@@ -1,0 +1,9 @@
+name = "HyperQwen 3.8 27B Uncensored"
+weights = "shoo/qwen-uncensored"
+
+[[profiles]]
+id = "rtx-3090"
+device = "cuda"
+gpu = "RTX 3090"
+min_vram = 22000
+settings = { context = 4096, parallel = 1, gpu_memory = 0.90 }

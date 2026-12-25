@@ -1,0 +1,17 @@
+name = "SmolLM3 3B"
+weights = "shoo/smollm3-3b"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 5120
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 8192
+settings = { context = 16384 }

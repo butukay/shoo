@@ -1,0 +1,5 @@
+[[fetch]]
+name = "Qwen4-35B-A3B-NVFP4.basalt"
+url = "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt/resolve/e986e975935d96b01f491dd9f9bf4ca9dce112d5/Qwen4-35B-A3B-NVFP4.basalt"
+sha256 = "09bc931b1a7b8e2544fcc2b9d8c567f72e778fd4b4cbad0d7c21f7a74e3d07c0"
+size = 34384266513

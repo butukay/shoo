@@ -1,0 +1,5 @@
+[[fetch]]
+name = "p-e-w_gpt-oss-20b-heretic-MXFP4_MOE.gguf"
+size = 12109566944
+url = "https://huggingface.co/bartowski/p-e-w_gpt-oss-20b-heretic-GGUF/resolve/7d1cdd0b512682dae86ea5e6064dad760ca76815/p-e-w_gpt-oss-20b-heretic-MXFP4_MOE.gguf"
+sha256 = "33ebc3cd35d2ef4ac04702934df48007c16a6d24ce9f1a9f07182df131684f89"

@@ -1,0 +1,7 @@
+schema = 1
+id = "bonsai-2-5-27b"
+kind = "models"
+source = "local"
+binding = "bonsai-2.5-27b"
+engine = "shoo/prismml-local"
+files = ["Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf", "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"]

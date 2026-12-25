@@ -1,0 +1,9 @@
+[[fetch]]
+url = "https://github.com/Niko1221/Strata/releases/download/v0.2.42/strata-control-0.1.94-linux-x86_64.tar.gz"
+size = 97181486
+sha256 = "15c8e34e5c6078b1f1db532d37328ce89852f4584d8630531012bf18a4c37f06"
+
+[[fetch]]
+url = "https://github.com/Niko1221/Strata/releases/download/v0.2.42/strata-glimmer-0.1.94-linux-x86_64-cuda-cuda13.tar.gz"
+size = 602076391
+sha256 = "41023c4b2d3c42754aca0045a655e713c31c0c87e67986784aae734c0d41f5d7"

@@ -1,0 +1,13 @@
+schema = 1
+id = "deepseek-r1-8b"
+kind = "models"
+version = "1"
+label = "DeepSeek R1 0528 Qwen3 8B"
+identity = "unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF"
+revision = "eb48357c179d34dbf515983f798dfb8752a0f261"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["DeepSeek-R1-0528-Qwen3-8B-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

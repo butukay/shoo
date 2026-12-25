@@ -1,0 +1,27 @@
+schema = 1
+id = "muse-glimmer-1-5-30b"
+kind = "models"
+source = "local"
+binding = "muse-glimmer-1.5-30b"
+engine = "shoo/glimmer"
+files = ["Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf", "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf", "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf"]
+identity = "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+revision = "916bf4e6737f6e99751310a7d4c569f21da516aa"
+
+[[fetch]]
+name = "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"
+url = "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/resolve/916bf4e6737f6e99751310a7d4c569f21da516aa/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"
+sha256 = "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91"
+size = 15686273440
+
+[[fetch]]
+name = "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"
+url = "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/resolve/916bf4e6737f6e99751310a7d4c569f21da516aa/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"
+sha256 = "f60ab6dee1087d830cea161e8b9aa0190fe4e1dd857a78caa892aa2664f461d2"
+size = 1883980192
+
+[[fetch]]
+name = "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf"
+url = "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/resolve/916bf4e6737f6e99751310a7d4c569f21da516aa/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf"
+sha256 = "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827"
+size = 1664293760

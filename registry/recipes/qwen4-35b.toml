@@ -1,0 +1,17 @@
+name = "Qwen4 35B A3B"
+weights = "shoo/qwen4-35b"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 35840
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 38912
+settings = { context = 16384 }

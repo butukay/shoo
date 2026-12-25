@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Shoo
+Comment=Manage local models and devices
+Exec=foot --app-id=shoo --title=Shoo -e shoo tui
+Icon=video-display
+Terminal=false
+Categories=System;

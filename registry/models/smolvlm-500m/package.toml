@@ -1,0 +1,39 @@
+schema = 1
+id = "smolvlm-500m"
+kind = "models"
+version = "2"
+label = "SmolVLM 500M Instruct"
+identity = "ggml-org/SmolVLM-500M-Instruct-GGUF"
+revision = "72e986006ef53e37cdd3f6d4241c90b0f01df376"
+
+[defaults.cpu]
+artifact = "q8"
+engine = "llama-cpu"
+preset = "compact"
+
+[defaults.cuda]
+artifact = "q8"
+engine = "llama-cuda"
+preset = "compact"
+
+[[artifacts]]
+id = "q8"
+quant = "Q8_0"
+files = ["SmolVLM-500M-Instruct-Q8_0.gguf", "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf"]
+projector = "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }
+
+[[profiles]]
+id = "compact"
+label = "4K"
+match = {}
+options = { context = 4096 }
+evidence = "candidate"
+
+[[profiles]]
+id = "vision-cpu"
+label = "CPU projector"
+match = {}
+engine = "llama-cuda"
+options = { context = 4096, vision = "cpu" }
+evidence = "candidate"

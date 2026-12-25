@@ -1,0 +1,17 @@
+name = "GLM 4.7 Flash"
+weights = "shoo/glm47-flash"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 21504
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 24576
+settings = { context = 16384 }

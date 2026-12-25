@@ -1,0 +1,13 @@
+schema = 1
+id = "lfm25-24b"
+kind = "models"
+version = "1"
+label = "LFM2.5 24B A2B"
+identity = "LiquidAI/LFM2.5-24B-A2B-GGUF"
+revision = "d790f111166905bfb36a81e12a403701ac23a1ca"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["LFM2.5-24B-A2B-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

@@ -1,0 +1,8 @@
+schema = 1
+id = "llama-cuda"
+kind = "engines"
+version = "b11429"
+label = "llama.cpp · CUDA 12.8"
+entry = "llama-server"
+adapter = "llama.cpp"
+requirements = { arch = "x86_64", device = "cuda", min_cuda = "12.8" }

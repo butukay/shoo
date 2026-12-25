@@ -1,0 +1,13 @@
+schema = 1
+id = "llama32-3b"
+kind = "models"
+version = "1"
+label = "Llama 3.2 3B Instruct"
+identity = "unsloth/Llama-3.2-3B-Instruct-GGUF"
+revision = "e7d0997e49c9cb00d88b4c1a6a16aa894b0bbc31"
+
+[[artifacts]]
+id = "q8_0"
+quant = "Q8_0"
+files = ["Llama-3.2-3B-Instruct-Q8_0.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

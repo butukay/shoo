@@ -1,0 +1,14 @@
+schema = 1
+id = "gemma4-e4b"
+kind = "models"
+version = "1"
+label = "Gemma 4 E4B IT"
+identity = "google/gemma-4-E4B-it-qat-q4_0-gguf"
+revision = "4b4a2c1d584be7264f87aac328a1bc739ce81b6c"
+
+[[artifacts]]
+id = "q4_0"
+quant = "Q4_0"
+files = ["gemma-4-E4B_q4_0-it.gguf", "gemma-4-E4B-it-mmproj.gguf"]
+projector = "gemma-4-E4B-it-mmproj.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

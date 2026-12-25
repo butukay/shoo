@@ -1,0 +1,9 @@
+{
+  "custom/shoo": {
+    "exec": "$HOME/.local/bin/shoo waybar",
+    "return-type": "json",
+    "interval": 5,
+    "exec-on-event": false,
+    "on-click": "foot --app-id=shoo --title=Shoo -e $HOME/.local/bin/shoo tui"
+  }
+}

@@ -1,0 +1,6 @@
+schema = 1
+id = "gpt-oss-20b"
+kind = "models"
+source = "local"
+binding = "ollama/gpt-oss:20b"
+engine = "shoo/ollama"

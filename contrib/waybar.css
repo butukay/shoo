@@ -1,0 +1,12 @@
+#custom-shoo {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 12px;
+  color: #b7afc4;
+  padding: 0 9px;
+  margin: 5px 1px;
+  border-radius: 7px;
+}
+#custom-shoo:hover { background: #302b3c; color: #e4dfed; }
+#custom-shoo.running { background: #30283f; color: #d3c4ff; }
+#custom-shoo.loading { color: #e2c28c; }
+#custom-shoo.error { color: #ed9aaa; }

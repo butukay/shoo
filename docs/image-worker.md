@@ -1,0 +1,9 @@
+# Shoo image worker
+
+The [built-in worker](../shoo/image_worker.py) runs one model per private loopback endpoint. Its model table uses the release settings for [FLUX.2 Klein SDNQ](https://huggingface.co/Disty0/FLUX.2-klein-4B-SDNQ-4bit-dynamic), [Krea 2 Turbo SDNQ](https://huggingface.co/OzzyGT/Krea_2_Turbo_sdnq_dynamic_4bit), [MOSS Image SFT](https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT) and [OrbitQuant W4A8](https://huggingface.co/WaveCut/MOSS-Image-SFT-OrbitQuant-W4A8). The two MOSS snapshots include Python code. Shoo requires explicit approval for that snapshot and GPU before it imports the loader in the sandbox. OrbitQuant accepts `model` or `none` for offload.
+
+Use the [gateway image API](api.md) or `shoo image`. A healthy worker can report `loaded=false` until the first generation. A single request loads the pipeline, applies the per-process PyTorch allocator budget and runs inference. The allocator budget does not cap every allocation made by the driver. During loading and generation, `busy=true` and competing requests receive a busy error.
+
+The gateway calls the private MCP tool `generate_image`, reads PNG chunks with `resources/read` and calls `release_media`. Images stay in memory for up to five minutes, with a combined limit of 50 MiB and eight resources. The worker discards a result when it detects a disconnected client after generation. An in-progress GPU kernel can finish first.
+
+[Fixture tests](../tests/test_image_worker.py) exercise the local MCP client, offload options, lifecycle, authentication and sandbox startup. They use synthetic output. Image quality, VRAM fit and throughput require real hardware tests. The [runtime lock](../registry/runtimes/imagegen-cp314.toml) uses newer Diffusers and Transformers versions than the pinned OrbitQuant snapshot requests, so validate that combination before relying on it.

@@ -1,0 +1,13 @@
+schema = 1
+id = "nemotron35-lightning-30b"
+kind = "models"
+version = "1"
+label = "Nemotron 3.5 Lightning 30B A3B"
+identity = "ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
+revision = "75d8aba6a80eb9481ae3802f39ed8abb06d6e2e0"
+
+[[artifacts]]
+id = "q4_0"
+quant = "Q4_0"
+files = ["NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Q4_0.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

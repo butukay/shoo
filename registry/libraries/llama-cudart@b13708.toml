@@ -1,0 +1,5 @@
+[[fetch]]
+name = "cudart-llama-b13708-bin-ubuntu-cuda-12.8-x64.tar.gz"
+url = "https://github.com/ggml-org/llama.cpp/releases/download/b13708/cudart-llama-b13708-bin-ubuntu-cuda-12.8-x64.tar.gz"
+sha256 = "812f54575340d71d2dd49f8f20ff0c4772c8d2ed500644a0b4bfa1da27796172"
+size = 594379724

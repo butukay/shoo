@@ -1,0 +1,16 @@
+schema = 1
+component = "models"
+label = "GPT OSS 20B · Ollama"
+provider = "ollama"
+repo = "library/gpt-oss"
+revision = "20b"
+note = "Pinned Ollama manifest and layers. No running daemon required."
+
+files = [
+  { name = "manifests-v2/ollama.com/library/gpt-oss/20b", size = 1051, sha256 = "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe" },
+  { name = "blobs/sha256-e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038", size = 139, sha256 = "e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038" },
+  { name = "blobs/sha256-8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716", size = 13793422816, sha256 = "8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716" },
+  { name = "blobs/sha256-fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c", size = 7240, sha256 = "fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c" },
+  { name = "blobs/sha256-f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6", size = 11353, sha256 = "f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6" },
+  { name = "blobs/sha256-d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182", size = 18, sha256 = "d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182" },
+]

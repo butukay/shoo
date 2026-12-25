@@ -1,0 +1,13 @@
+schema = 1
+id = "gpt-oss-120b"
+kind = "models"
+version = "1"
+label = "GPT OSS 120B"
+identity = "ggml-org/gpt-oss-120b-GGUF"
+revision = "f59990363fbbb67f01bce03e5e7bf0929e3e320b"
+
+[[artifacts]]
+id = "mxfp4"
+quant = "MXFP4"
+files = ["gpt-oss-120b-MXFP4.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

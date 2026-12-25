@@ -1,0 +1,5 @@
+[[fetch]]
+name = "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Q4_0.gguf"
+url = "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/resolve/75d8aba6a80eb9481ae3802f39ed8abb06d6e2e0/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Q4_0.gguf"
+sha256 = "b09a3de2c7459c63590e23f4ddc52670d12dc7c28fd834e71cb6c917423b133b"
+size = 18898091616

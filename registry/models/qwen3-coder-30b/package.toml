@@ -1,0 +1,13 @@
+schema = 1
+id = "qwen3-coder-30b"
+kind = "models"
+version = "1"
+label = "Qwen3 Coder 30B A3B Instruct"
+identity = "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF"
+revision = "ef85c7f175f00be8af4e1de0c14e59ce7e5d0db3"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

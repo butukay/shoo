@@ -1,0 +1,11 @@
+schema = 1
+component = "engines"
+label = "Ollama · Linux x86-64"
+provider = "release"
+repo = "ollama/ollama"
+revision = "v0.40.25"
+note = "Upstream Linux archive. The distribution build may differ."
+
+files = [
+  { name = "ollama-linux-amd64.tar.zst", size = 1756992961, sha256 = "48dae470e2cf4a5d42d36dcf8a9364facef4bd277bf2a7a5e7518a9991d4ef99" },
+]

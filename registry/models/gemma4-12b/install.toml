@@ -1,0 +1,11 @@
+[[fetch]]
+name = "gemma-4-12b-it-qat-q4_0.gguf"
+url = "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/gemma-4-12b-it-qat-q4_0.gguf"
+sha256 = "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b"
+size = 6975879296
+
+[[fetch]]
+name = "mmproj-gemma-4-12b-it-qat-q4_0.gguf"
+url = "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/mmproj-gemma-4-12b-it-qat-q4_0.gguf"
+sha256 = "cb018338a7538a9814d994bfe54644c71eb7ed54e31eae2f721e45fd3c260da7"
+size = 175115616

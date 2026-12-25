@@ -1,0 +1,13 @@
+schema = 1
+id = "qwen3-4b"
+kind = "models"
+version = "1"
+label = "Qwen3 4B Instruct 2507"
+identity = "unsloth/Qwen3-4B-Instruct-2507-GGUF"
+revision = "a06e946bb6b655725eafa393f4a9745d460374c9"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Qwen3-4B-Instruct-2507-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

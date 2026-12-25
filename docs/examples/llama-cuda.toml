@@ -1,0 +1,15 @@
+schema = 1
+id = "llama-cuda"
+kind = "engines"
+version = "b13708"
+label = "llama.cpp · CUDA 12.8"
+entry = "llama-server"
+adapter = "llama.cpp"
+requirements = { arch = "x86_64", device = "cuda", min_cuda = "12.8", min_cc = "5.0" }
+dependencies = ["shoo/llama-cudart@b13708"]
+
+[[fetch]]
+name = "llama-b13708-bin-ubuntu-cuda-12.8-x64.tar.gz"
+url = "https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-bin-ubuntu-cuda-12.8-x64.tar.gz"
+sha256 = "f5072332ead30c53d1dd7649f42acc7dc41ae63fe63470a8976ad87b2d8eb0b5"
+size = 244413536

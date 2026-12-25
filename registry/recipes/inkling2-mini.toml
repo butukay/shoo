@@ -1,0 +1,17 @@
+name = "Inkling 2 Mini"
+weights = "shoo/inkling2-mini"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 20480
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 23552
+settings = { context = 16384 }

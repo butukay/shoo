@@ -1,0 +1,17 @@
+schema = 1
+id = "qwen4-basalt"
+kind = "models"
+version = "1"
+label = "Qwen4 35B A3B · Basalt"
+identity = "jesdga/Qwen4-35B-A3B-Basalt"
+revision = "e986e975935d96b01f491dd9f9bf4ca9dce112d5"
+
+[defaults.cuda]
+artifact = "nvfp4"
+engine = "basalt"
+
+[[artifacts]]
+id = "nvfp4"
+quant = "NVFP4"
+files = ["Qwen4-35B-A3B-NVFP4.basalt"]
+engines = { basalt = "v0.11.0" }

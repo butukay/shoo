@@ -1,0 +1,11 @@
+[[fetch]]
+name = "Qwen3.8-27B-Q4_K_M.gguf"
+url = "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF/resolve/04022f64f79dd60cc01a1916a0021683f6bf5a06/Qwen3.8-27B-Q4_K_M.gguf"
+sha256 = "53c76c79094c8f908c185c12a7b341454be014f18bf43f140c4589890657c8cb"
+size = 19403678976
+
+[[fetch]]
+name = "mmproj-Qwen3.8-27B-Q8_0.gguf"
+url = "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF/resolve/04022f64f79dd60cc01a1916a0021683f6bf5a06/mmproj-Qwen3.8-27B-Q8_0.gguf"
+sha256 = "2e968a6af97ce35d8971890b257b9b7edabf20ad91450501fa53162a19ee33eb"
+size = 629247008

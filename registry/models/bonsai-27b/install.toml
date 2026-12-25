@@ -1,0 +1,11 @@
+[[fetch]]
+name = "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf"
+url = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf"
+sha256 = "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+size = 6232818944
+
+[[fetch]]
+name = "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"
+url = "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf"
+sha256 = "6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903"
+size = 629246976

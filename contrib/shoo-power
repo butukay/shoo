@@ -1,0 +1,12 @@
+#!/usr/bin/bash
+set -eu
+if [[ $# != 2 || ! $1 =~ ^GPU-[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$ || ! $2 =~ ^[0-9]{1,4}(\.[0-9]{1,2})?$ ]]; then
+    echo 'Usage: shoo-power GPU-UUID WATTS' >&2
+    exit 2
+fi
+base=/usr/local/lib/shoo/nvidia
+version=$(/usr/bin/awk 'match($0, /[0-9]+\.[0-9]+\.[0-9]+/) { print substr($0, RSTART, RLENGTH); exit }' /proc/driver/nvidia/version)
+if [[ -n $version && -x $base/$version/usr/bin/nvidia-smi ]]; then
+    exec /usr/bin/env -i PATH=/usr/bin LD_LIBRARY_PATH="$base/$version/usr/lib" "$base/$version/usr/bin/nvidia-smi" -i "$1" -pl "$2"
+fi
+exec /usr/bin/env -i PATH=/usr/bin /usr/bin/nvidia-smi -i "$1" -pl "$2"

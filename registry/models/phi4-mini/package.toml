@@ -1,0 +1,13 @@
+schema = 1
+id = "phi4-mini"
+kind = "models"
+version = "1"
+label = "Phi 4 Mini Instruct"
+identity = "unsloth/Phi-4-mini-instruct-GGUF"
+revision = "78eb92a46fc37e6b524df991ed9aca9bc6aa7b80"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Phi-4-mini-instruct-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

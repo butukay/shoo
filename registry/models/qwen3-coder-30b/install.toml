@@ -1,0 +1,5 @@
+[[fetch]]
+name = "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf"
+url = "https://huggingface.co/ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF/resolve/ef85c7f175f00be8af4e1de0c14e59ce7e5d0db3/Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf"
+sha256 = "f6050b4da22869aa3fb9d94bb3314e9fc5a027d4741c1f97761c387d6b2b2335"
+size = 17988419552

@@ -1,0 +1,7 @@
+schema = 1
+id = "hyperqwen-original"
+kind = "models"
+source = "local"
+binding = "hyperqwen-original"
+engine = "shoo/vllm"
+files = ["config.json", "model.safetensors.index.json", "tokenizer.json", "mtp_draft_vocab_ids.pt"]

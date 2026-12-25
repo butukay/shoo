@@ -1,0 +1,7 @@
+name = "Qwen Chat"
+engine = "shoo/llama-cpp@b13708"
+weights = "hf/Qwen/Qwen2.5-0.5B-Instruct-GGUF@9217f5db79a29953eb74d5343926648285ec7e67"
+quant = "Q4_K_M"
+
+[settings]
+context = 4096

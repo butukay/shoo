@@ -1,0 +1,8 @@
+schema = 1
+id = "prismml"
+kind = "engines"
+version = "prism-b12232-f702476"
+label = "PrismML · CUDA 13.3"
+entry = "llama-server"
+adapter = "PrismML"
+requirements = { arch = "x86_64", device = "cuda", min_cuda = "13.3", min_cc = "7.5" }

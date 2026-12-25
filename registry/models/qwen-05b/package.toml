@@ -1,0 +1,43 @@
+schema = 1
+id = "qwen-05b"
+kind = "models"
+version = "2"
+label = "Qwen2.5 0.5B Instruct"
+identity = "Qwen/Qwen2.5-0.5B-Instruct-GGUF"
+revision = "9217f5db79a29953eb74d5343926648285ec7e67"
+
+[defaults.cpu]
+artifact = "q4"
+engine = "llama-cpu"
+preset = "compact"
+
+[defaults.cuda]
+artifact = "q4"
+engine = "llama-cuda"
+preset = "compact"
+
+[[artifacts]]
+id = "q4"
+quant = "Q4_K_M"
+files = ["qwen2.5-0.5b-instruct-q4_k_m.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }
+
+[[artifacts]]
+id = "q8"
+quant = "Q8_0"
+files = ["qwen2.5-0.5b-instruct-q8_0.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }
+
+[[profiles]]
+id = "compact"
+label = "4K"
+match = {}
+options = { context = 4096 }
+evidence = "candidate"
+
+[[profiles]]
+id = "long"
+label = "16K"
+match = { min_vram = 4096 }
+options = { context = 16384 }
+evidence = "candidate"

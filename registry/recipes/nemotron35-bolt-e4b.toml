@@ -1,0 +1,17 @@
+name = "Nemotron 3.5 Bolt E4B"
+weights = "shoo/nemotron35-bolt-e4b"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 10240
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 13312
+settings = { context = 16384 }

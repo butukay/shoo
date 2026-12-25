@@ -1,0 +1,11 @@
+[[fetch]]
+name = "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"
+url = "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/0102285ad796bd99af90f58de616092e5630e970/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"
+sha256 = "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"
+size = 5198911904
+
+[[fetch]]
+name = "Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf"
+url = "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/0102285ad796bd99af90f58de616092e5630e970/Ministral-3-8B-Instruct-2512-BF16-mmproj.gguf"
+sha256 = "e799380f596d152ff4026a72d409ecc89c96cd437676804bc3f2ab3bd6b486ec"
+size = 858283168

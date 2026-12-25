@@ -1,0 +1,7 @@
+schema = 1
+id = "moss-bf16"
+kind = "models"
+source = "local"
+binding = "image/moss-bf16"
+engine = "shoo/imagegen"
+files = ["model_index.json", "pipeline_moss_image.py"]

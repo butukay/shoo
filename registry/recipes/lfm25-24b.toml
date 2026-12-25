@@ -1,0 +1,17 @@
+name = "LFM2.5 24B A2B"
+weights = "shoo/lfm25-24b"
+
+[settings]
+context = 4096
+
+[[profiles]]
+id = "8k"
+device = "cuda"
+min_vram = 17408
+settings = { context = 8192 }
+
+[[profiles]]
+id = "16k"
+device = "cuda"
+min_vram = 20480
+settings = { context = 16384 }

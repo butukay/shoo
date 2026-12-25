@@ -1,0 +1,2 @@
+name = "MOSS Image SFT BF16"
+weights = "shoo/moss-sft"

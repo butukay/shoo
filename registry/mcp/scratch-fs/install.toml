@@ -1,0 +1,5 @@
+[[fetch]]
+name = "mcp-filesystem-server_linux_amd64.tar.gz"
+url = "https://github.com/mark3labs/mcp-filesystem-server/releases/download/v0.11.1/mcp-filesystem-server_linux_amd64.tar.gz"
+sha256 = "816416ddebb7b426c9d4222453b5b0b6f97a281d0dce9bb4c5c6755e691ce376"
+size = 2154038

@@ -1,0 +1,19 @@
+schema = 1
+id = "whisper-large-v3-turbo"
+kind = "models"
+version = "1"
+label = "Whisper Large V3 Turbo"
+identity = "dropbox-dash/faster-whisper-large-v3-turbo"
+revision = "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf"
+
+[[artifacts]]
+id = "ct2"
+quant = "FP16"
+files = [
+  "model.bin",
+  "config.json",
+  "tokenizer.json",
+  "vocabulary.json",
+  "preprocessor_config.json",
+]
+engines = { whisper-local = "local" }

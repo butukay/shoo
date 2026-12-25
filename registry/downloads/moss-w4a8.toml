@@ -1,0 +1,36 @@
+schema = 1
+component = "models"
+label = "MOSS Image SFT"
+provider = "hf"
+repo = "WaveCut/MOSS-Image-SFT-OrbitQuant-W4A8"
+revision = "1e58836570840cea822d0c694be9764369da8820"
+note = "Includes Python loaders as inactive files."
+
+files = [
+  { name = "SHA256SUMS", size = 2441, sha256 = "8c658d1661ddffc40d5f99e0ba81cd27993572c2c86f762cf8bdfbea29bcf1df" },
+  { name = "manifest.json", size = 1619, sha256 = "271bf3e9bb3354af5ade0b886911fe6072c31103c4096af2df4b3e370f806cdd" },
+  { name = "moss_orbitquant.py", size = 6341, sha256 = "17dfc772779b692fa7901b0be737f0f7fca7b397bf0be8f7149e8bdf8f7889d1" },
+  { name = "pipeline_moss_image.py", size = 25060, sha256 = "1dac1aca9feb1bfdfc727a401e4b67d61a505d3190706d1b7d2d784f88678b31" },
+  { name = "requirements.txt", size = 114, sha256 = "76047421de7f44f3391919ad224ca5df1e499d5211844005b9ff2a8d6cfaaf74" },
+  { name = "scheduler/scheduler_config.json", size = 494, sha256 = "707322832cc507dfb8c51c0e0cd04d44ee2d30a9b036b6f3c47d6c17aa71adf0" },
+  { name = "text_encoder/config.json", size = 3111, sha256 = "e3aff83cd38a875f014ea4fe96d8726014486b3bf5bb3d749376744e19dced1a" },
+  { name = "text_encoder/gptq-info.json", size = 14517, sha256 = "b15bf4268a0489b081ebdce650f9298779dcdfd8801dcc2988483e1c7f883409" },
+  { name = "text_encoder/model.safetensors", size = 5507971640, sha256 = "20500a3b0bddc1d1d60fcfc30444210a9907542bcb5a16368f48408a2d776e49" },
+  { name = "tokenizer/chat_template.jinja", size = 7756, sha256 = "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715" },
+  { name = "tokenizer/tokenizer.json", size = 19989325, sha256 = "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523" },
+  { name = "tokenizer/tokenizer_config.json", size = 1123, sha256 = "bee8eba30f0eb4af73c0fe2cd06d0f89b657d7819941c438157ec42f7c80ea87" },
+  { name = "transformer/config.json", size = 240, sha256 = "3291c3a1c7adc22b8182a0de25ca8ec97474d72715ce84adbab09cc0be24f666" },
+  { name = "transformer/gptq-info.json", size = 18817, sha256 = "64cba9fd501a1d81a1ab1877010c46ba2fe094e4ffffb8c902d25c79e4a085e1" },
+  { name = "transformer/model.safetensors", size = 3032845728, sha256 = "fa1db04a47b04eda09fd6ff2f0534110c2111bb0dc2b44b4b6d81ecb241301f3" },
+  { name = "transformer/orbitquant_codebooks.safetensors", size = 576, sha256 = "061d1725029f3f5742de3ffd258512a279e7e60a5da5c69c806c52fa1eedcbab" },
+  { name = "transformer/orbitquant_manifest.json", size = 52445, sha256 = "b373839c183ebe5591bf71e6ff7f423952288beea334e61dda7378554fe84525" },
+  { name = "transformer/orbitquant_rotations.safetensors", size = 192296, sha256 = "4c8c3e25e2e822da906970e4ba744f3d79ce9576aaffe2ac5eb4521f457ef004" },
+  { name = "transformer/quantization_config.json", size = 1052, sha256 = "9535aa914d82aa9cc23a5dcec8b4381d89c2cb4d42985905094ecbf0150f5edf" },
+  { name = "vae/config.json", size = 838, sha256 = "cc77f3f0ce0357039c71018dc19edaa4fcceb0c2f7488fdc2b9c0580d6baafa1" },
+  { name = "vae/diffusion_pytorch_model.safetensors", size = 249521372, sha256 = "c3bdf94dc67ec69b30ea9fe1fa8340085679cae64d019f7c7e4a9921f1a7f17a" },
+]
+
+[recipe]
+model = "image/moss-orbitquant"
+adapter = "ImageGen"
+quant = ["OrbitQuant", "W4A8"]

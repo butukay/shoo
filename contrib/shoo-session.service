@@ -1,0 +1,14 @@
+[Unit]
+Description=Shoo GPU power limits and model autostart
+Wants=shoo-gateway.service
+StartLimitIntervalSec=90
+StartLimitBurst=8
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/shoo session-init
+Restart=on-failure
+RestartSec=8s
+
+[Install]
+WantedBy=default.target

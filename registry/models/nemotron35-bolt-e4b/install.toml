@@ -1,0 +1,11 @@
+[[fetch]]
+name = "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf"
+url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf"
+sha256 = "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514"
+size = 6180446624
+
+[[fetch]]
+name = "Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf"
+url = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/resolve/f42033d1f1cbbb6c01610ee05d33644e7a611f49/Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf"
+sha256 = "c63a6789192d19d8880b0a63c2d56cbda10a3e8f647ed3fd25deceb0bd00244b"
+size = 991551840

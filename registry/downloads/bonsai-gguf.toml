@@ -1,0 +1,17 @@
+schema = 1
+component = "models"
+label = "Bonsai 2.5 27B"
+provider = "hf"
+repo = "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+revision = "28a7093cc25bc151cc2b284c5570f12ce343fdcf"
+note = "PTQ1_0 MTP model and vision projector for a configured PrismML build."
+
+files = [
+  { name = "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf", size = 6232818944, sha256 = "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431" },
+  { name = "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf", size = 629246976, sha256 = "6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903" },
+]
+
+[recipe]
+model = "bonsai-2.5-27b"
+adapter = "PrismML"
+quant = ["GGUF", "PTQ1_0", "MTP"]

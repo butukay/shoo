@@ -1,0 +1,5 @@
+[[fetch]]
+name = "Llama-3.1-8B-Instruct-Q4_K_M.gguf"
+url = "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF/resolve/600b0020115fd6b17f0752848fe7b5a1be686bcd/Llama-3.1-8B-Instruct-Q4_K_M.gguf"
+sha256 = "b3bdbf23b47d7e6bb791c99b206deb169cd5a96362a9e3399028df2faacdc506"
+size = 4920739200

@@ -1,0 +1,16 @@
+schema = 1
+component = "models"
+label = "GPT OSS 20B Uncensored"
+provider = "hf"
+repo = "bartowski/p-e-w_gpt-oss-20b-heretic-GGUF"
+revision = "7d1cdd0b512682dae86ea5e6064dad760ca76815"
+note = "Heretic GGUF weights only. The local Ollama tag and template are separate."
+
+files = [
+  { name = "p-e-w_gpt-oss-20b-heretic-MXFP4_MOE.gguf", size = 12109566944, sha256 = "33ebc3cd35d2ef4ac04702934df48007c16a6d24ce9f1a9f07182df131684f89" },
+]
+
+[recipe]
+model = "gpt-oss-20b-uncensored"
+adapter = "llama.cpp"
+quant = ["GGUF", "MXFP4_MOE"]

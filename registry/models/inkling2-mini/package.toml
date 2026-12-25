@@ -1,0 +1,14 @@
+schema = 1
+id = "inkling2-mini"
+kind = "models"
+version = "1"
+label = "Inkling 2 Mini"
+identity = "ggml-org/Inkling-2-Mini-GGUF"
+revision = "0bdc580634ceac4c4d921f452777bf44228de9af"
+
+[[artifacts]]
+id = "iq4_nl"
+quant = "IQ4_NL"
+files = ["Inkling-2-Mini-IQ4_NL.gguf", "mmproj-Inkling-2-Mini-Q8_0.gguf"]
+projector = "mmproj-Inkling-2-Mini-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

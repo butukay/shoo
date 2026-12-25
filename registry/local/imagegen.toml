@@ -1,0 +1,5 @@
+schema = 1
+id = "imagegen"
+kind = "engines"
+source = "local"
+binding = "ImageGen"

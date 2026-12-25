@@ -1,0 +1,13 @@
+schema = 1
+id = "nemotron3-nano-4b"
+kind = "models"
+version = "1"
+label = "Nemotron 3 Nano 4B"
+identity = "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+revision = "8e81be55c5aa3d63bb82b6ceec62d50805d9e1bb"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

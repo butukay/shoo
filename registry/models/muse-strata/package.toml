@@ -1,0 +1,17 @@
+schema = 1
+id = "muse-strata"
+kind = "models"
+version = "1"
+label = "Muse Glimmer 1.5 30B · Strata"
+identity = "meta-models/Muse-Glimmer-1.5-30B-GGUF"
+revision = "916bf4e6737f6e99751310a7d4c569f21da516aa"
+
+[defaults.cuda]
+artifact = "int4"
+engine = "strata"
+
+[[artifacts]]
+id = "int4"
+quant = "INT4-Q4_K"
+files = ["Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"]
+engines = { strata = "v0.2.42" }

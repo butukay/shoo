@@ -1,0 +1,7 @@
+schema = 1
+id = "hyperqwen-uncensored"
+kind = "models"
+source = "local"
+binding = "hyperqwen-uncensored"
+engine = "shoo/vllm"
+files = ["config.json", "model.safetensors.index.json", "tokenizer.json"]

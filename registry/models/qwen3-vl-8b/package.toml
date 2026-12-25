@@ -1,0 +1,14 @@
+schema = 1
+id = "qwen3-vl-8b"
+kind = "models"
+version = "1"
+label = "Qwen3 VL 8B Instruct"
+identity = "Qwen/Qwen3-VL-8B-Instruct-GGUF"
+revision = "f982a07559d4a2f6c8744d840bf6fccab30eea96"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["Qwen3VL-8B-Instruct-Q4_K_M.gguf", "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf"]
+projector = "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf"
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

@@ -1,0 +1,13 @@
+schema = 1
+id = "glm47-flash"
+kind = "models"
+version = "1"
+label = "GLM 4.7 Flash"
+identity = "unsloth/GLM-4.7-Flash-GGUF"
+revision = "0d32489ecb9db6d2a4fc93bd27ef01519f95474d"
+
+[[artifacts]]
+id = "q4_k_m"
+quant = "Q4_K_M"
+files = ["GLM-4.7-Flash-Q4_K_M.gguf"]
+engines = { llama-cpu = "b13708", llama-cuda = "b13708" }

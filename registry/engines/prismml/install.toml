@@ -1,0 +1,5 @@
+[[fetch]]
+name = "llama-prism-b12232-f702476-bin-linux-cuda-13.3-x64.tar.gz"
+url = "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12232-f702476/llama-prism-b12232-f702476-bin-linux-cuda-13.3-x64.tar.gz"
+sha256 = "69db0170344c7d57e0f60c1431bc6c36abd43ae81e032be013787b5e450ad472"
+size = 224483425
