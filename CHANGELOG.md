@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Generate a streaming reply or a PNG with `shoo test` using an already running model.
+
 ## 0.1.0
 
 First public preview for Linux x86-64.

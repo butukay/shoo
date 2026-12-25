@@ -23,15 +23,15 @@ shoo
 
 ## From a recipe to a reply
 
-Try a small model on CPU. Shoo shows the files and permissions before asking for approval. The first download is about 492 MiB.
+With the current source checkout, try a small model on CPU. Shoo shows the files and permissions before asking for approval. The first download is about 492 MiB.
 
 ```sh
 shoo run qwen-chat --device cpu --wait
-curl -sS http://127.0.0.1:8410/v1/chat/completions \
-  -H 'Content-Type: application/json' \
-  -d '{"model":"auto","messages":[{"role":"user","content":"What is the capital of France?"}]}'
+shoo test "What is the capital of France?"
 shoo stop cpu
 ```
+
+Run `shoo test` for a sample greeting. With an image generator running, try `shoo test image "A red fox in the snow" -o fox.png`. See [quick generation](docs/guide.md#quick-generation) for model selection and stdin. The original v0.1.0 release uses the [HTTP API](docs/api.md#models-and-resources) for chat.
 
 The API starts on demand with the default configuration. Other users on the same machine can reach it. [Set a client key](docs/api.md#authentication-and-access) on shared hosts.
 

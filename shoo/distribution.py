@@ -17,7 +17,7 @@ from . import ShooError
 
 LAUNCHER = Path('../lib/shoo/current/bin/shoo')
 MODULES = """
-__init__ accelerators bench bench_load catalog cli dependencies distribution doctor downloads gateway gpu hub
+__init__ accelerators bench bench_load catalog cli dependencies distribution doctor downloads gateway generate gpu hub
 image image_store image_worker interpreters isolation layouts library local_packages mcp model_settings offload
 packages power presets python_store recipe_info recipe_sources recipes refs registry registry_sandbox registry_store
 resources runtime selection services sources speech_store split storage transcriber transfers transports tui

@@ -151,6 +151,25 @@ Shoo reads `$XDG_CONFIG_HOME/shoo/config.toml`, normally `~/.config/shoo/config.
 
 ImageGen recipes that use a custom pipeline, a loader or Python files in their snapshot require explicit consent for the exact snapshot and device. Review the code first. Use the digest from the dry run for `--trust-code SHA256` or review the prompt in the UI. The service receives read-only model and runtime files, only the chosen NVIDIA device, a temporary instance token and a private network namespace with a loopback bridge. It expires after six hours. If isolation is unavailable, the launch fails. Code and driver access still carry risk. Locally configured executables, personal service recipes and existing Python environments are trusted by the user.
 
+## Quick generation
+
+Use `shoo test` with an already running model. It connects directly to the local worker after checking the listener. It never installs a package, switches devices, or uses instances reserved for benchmarks.
+
+```sh
+shoo test
+shoo test "Write a one-line story about a lighthouse."
+shoo test text --model qwen-05b "What is 17 times 3?"
+printf 'Name a planet.' | shoo test - --json
+shoo test image
+shoo test image "A red fox in the snow" -o fox.png -W 768 -H 512 -s 7
+```
+
+Text streams to stdout. Use `-n 256` to limit the number of generated tokens or `--json` for a single structured reply. A lone `-` reads the prompt from stdin. Omit the prompt to use a short sample.
+
+Image mode saves a 512 × 512 PNG in the current directory and prints its path. Supply `-o FILE` or `-o DIRECTORY` to choose another location. Existing files are preserved. The `--image` flag also selects image mode. Use `--json` for the path, dimensions and seed.
+
+When multiple models are running, pass a model or package ID with `--model`, or select a specific worker with `--instance ID` from `shoo instances`. Use `--timeout SECONDS` to change the request timeout.
+
 ## API and MCP
 
 Use `http://127.0.0.1:8410/v1` for models, chat, completions, SSE, image generation and speech transcription. `/v1/instances` and `/v1/resources` provide read-only summaries. Streamable HTTP MCP clients connect to `/mcp/NAME`. The inference endpoints are accessible to local clients by default. Configure a client key in shared environments. MCP always requires a key. See [authentication, Origin rules and examples](api.md).

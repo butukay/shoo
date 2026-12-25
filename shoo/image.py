@@ -135,7 +135,7 @@ def target_path(output, filename):
     return path
 
 
-def download_image(endpoint, token, metadata, destination, timeout, **transport):
+def download_image(endpoint, token, metadata, destination, timeout, *, overwrite=True, **transport):
     uri = metadata.get('uri')
     size = metadata.get('size')
     chunk_size = metadata.get('chunk_size')
@@ -180,8 +180,12 @@ def download_image(endpoint, token, metadata, destination, timeout, **transport)
                 if len(chunk) != min(chunk_size, size - offset):
                     raise ShooError('Incomplete image chunk from ImageGen.')
                 handle.write(chunk)
-        os.replace(tmp_path, destination)
-        tmp_path = None
+        if overwrite:
+            os.replace(tmp_path, destination)
+            tmp_path = None
+        else:
+            # Atomically publish without replacing a path created during inference.
+            os.link(tmp_path, destination)
     finally:
         if tmp_path is not None:
             tmp_path.unlink(missing_ok=True)
@@ -195,7 +199,7 @@ def release(endpoint, token, uri, *, cgroup=None):
 
 
 def generate(prompt, *, output=None, width=DEFAULT_WIDTH, height=DEFAULT_HEIGHT,
-             seed=DEFAULT_SEED, timeout=DEFAULT_TIMEOUT, record=None, token=None, client=None):
+             seed=DEFAULT_SEED, timeout=DEFAULT_TIMEOUT, record=None, token=None, client=None, overwrite=True):
     prompt = validate(prompt, width, height, seed, timeout)
     record = active_service() if record is None else record
     cgroup = record.get('cgroup')
@@ -223,7 +227,8 @@ def generate(prompt, *, output=None, width=DEFAULT_WIDTH, height=DEFAULT_HEIGHT,
     uri = metadata.get('uri')
     try:
         destination = target_path(output, metadata.get('filename'))
-        download_image(endpoint, token, metadata, destination, deadline - time.monotonic(), cgroup=cgroup, client=client)
+        download_image(endpoint, token, metadata, destination, deadline - time.monotonic(),
+                       overwrite=overwrite, cgroup=cgroup, client=client)
     finally:
         if isinstance(uri, str) and re.fullmatch(r'media://image/[a-f0-9]{32}', uri):
             release(endpoint, token, uri, cgroup=cgroup)

@@ -56,6 +56,7 @@ class DistributionTests(unittest.TestCase):
             self.assertFalse((first / name).exists())
         self.assertIn('already current', self.install())
         self.assertIn('Validated', self.command(self.link, 'package', 'validate'))
+        self.assertIn('shoo test', self.command(self.link, 'test', '--help'))
         self.assertIn('gemma4-12b', self.command(self.link, 'recipe', 'search', 'gemma', '--device', 'cpu'))
         (self.checkout / 'LICENSE').write_text('updated')
         self.assertIn('updated', self.command(self.link, 'update', self.checkout))
@@ -96,6 +97,7 @@ class DistributionTests(unittest.TestCase):
         self.assertIn('catalog does not match', self.install(fail=True))
         self.assertEqual(self.link.resolve(), current)
         self.assertIn('Validated', self.command(self.link, 'package', 'validate'))
+        self.assertIn('shoo test', self.command(self.link, 'test', '--help'))
         edited = current.parents[1] / 'config/desktop.toml'
         edited.write_text('# keep my changes')
         self.assertIn('local edits', self.install(fail=True))

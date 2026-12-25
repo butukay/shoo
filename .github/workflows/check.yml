@@ -31,4 +31,4 @@ jobs:
           python bin/shoo run qwen-chat --device cpu --dry-run
           python -W error::ResourceWarning -m unittest -v test_recipes.Documents test_recipes.Lifecycle \
             test_recipe_sources test_bundled_gguf test_hub test_github_ref test_refs test_selection test_power \
-            test_doctor test_distribution test_first_run test_transfers test_recipe_catalog.CatalogTests
+            test_doctor test_distribution test_first_run test_transfers test_generate_cli test_recipe_catalog.CatalogTests

@@ -7,7 +7,7 @@ import json
 import sys
 
 from . import model_settings, resources, selection, isolation, packages, presets, sources, gateway, runtime, catalog
-from . import distribution, __version__, transfers, ShooError, recipes, doctor, bench, split, refs, mcp, gpu
+from . import distribution, __version__, transfers, ShooError, generate, recipes, doctor, bench, split, refs, mcp, gpu
 
 STATUS = {'active': 'ready', 'activating': 'loading', 'deactivating': 'stopping',
           'failed': 'failed', 'inactive': 'stopped', 'unknown': 'unknown'}
@@ -120,6 +120,7 @@ def parser():
     profiles.add_argument('--save', action='store_true', help='Save settings for this device')
     commands.add_parser('instances', help='List instances, units, readiness and PIDs as JSON')
     commands.add_parser('resources', help='Show resources, memory and processes as JSON')
+    generate.add_cli(commands)
     doctor.add_cli(commands)
     distribution.add_cli(commands)
     packages.add_cli(commands)
@@ -210,12 +211,18 @@ def dispatch():
                 extra['split'] = gpu.choose(gpu.read()[0], placement[0]), placement[1]
             return runtime.serve(model, device, int(port), unit, options,
                                  payload[1] if len(payload) > 1 else '', json.loads(payload[2]) if len(payload) > 2 else None, **extra)
-        args = parser().parse_args()
+        argv = sys.argv[1:]
+        # Keep the prompt optional, including after options in "test image -o file PROMPT".
+        if len(argv) >= 2 and argv[0] == 'test' and argv[1] in ('text', 'image'):
+            argv[1] = '--' + argv[1]
+        args = parser().parse_args(argv)
         if args.action in (None, 'tui'):
             if not sys.stdin.isatty() or not sys.stdout.isatty():
                 raise ShooError('Open a terminal to use the TUI. Run shoo --help for commands.')
             from .tui import run
             return run()
+        if args.action == 'test':
+            return generate.run_cli(args)
         if args.action == 'doctor':
             return doctor.run_cli(args)
         if args.action in ('update', 'uninstall'):
