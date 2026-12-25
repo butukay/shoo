@@ -86,8 +86,14 @@ class Lifecycle(unittest.TestCase):
             self.assertEqual(model.id, 'pkg/model/small/engine')
             self.assertEqual(start.call_args.kwargs['options'], {'context': 4096})
             self.assertEqual(len(self.fixture.requests), 3)
-            argv, env, *_ = runtime.launch_plan(model, gpu.cpu(), 8080)
+            # Only inspect argv here. The sandbox suite executes real bubblewrap separately.
+            with patch.object(registry_sandbox, 'BWRAP', str(self.home / 'fixture-bwrap')):
+                stub = Path(registry_sandbox.BWRAP)
+                stub.touch(mode=0o700)
+                argv, env, *_ = runtime.launch_plan(model, gpu.cpu(), 8080)
+            self.assertIn(str(stub), argv)
             self.assertIn('--unshare-all', argv)
+            self.assertIn('--disable-userns', argv)
             self.assertNotIn('XDG_CONFIG_HOME', env)
             again = json.loads(self.command(*args, '--dry-run'))
             self.assertEqual(again['bytes'], 0)
